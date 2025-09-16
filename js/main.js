@@ -1,5 +1,4 @@
-// main.js
-// Entry point, initializes app
+
 
 import { Storage } from "./storage.js";
 import { renderTasks } from "./render.js";
