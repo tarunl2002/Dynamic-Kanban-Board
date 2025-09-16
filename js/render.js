@@ -1,5 +1,3 @@
-// render.js
-// Responsible for rendering tasks in the UI
 
 import { createElement } from "./dom.js";
 

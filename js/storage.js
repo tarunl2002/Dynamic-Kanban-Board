@@ -1,5 +1,4 @@
-// storage.js
-// Handles persistence using localStorage
+
 
 const STORAGE_KEY = "kanbanTasks";
 

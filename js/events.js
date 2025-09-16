@@ -1,5 +1,3 @@
-// events.js
-// Handles event listeners (form, etc.)
 
 import { Storage } from "./storage.js";
 import { renderTasks } from "./render.js";
