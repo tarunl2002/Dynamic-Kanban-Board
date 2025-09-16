@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f8f9fa;
+}
+
+#board {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.column {
+  flex: 1;
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+  min-height: 300px;
+  border-radius: 5px;
+}
+
+.task-list {
+  min-height: 200px;
+}
+
+.task {
+  background: #e3f2fd;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: grab;
+}
+
+.task.dragging {
+  opacity: 0.5;
+}

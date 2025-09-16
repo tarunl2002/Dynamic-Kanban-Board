@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Kanban Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Kanban Board</h1>
+  
+
+  <form id="task-form">
+    <input type="text" id="task-title" placeholder="Task title" required>
+    <input type="text" id="task-desc" placeholder="Task description" required>
+    <button type="submit">Add Task</button>
+  </form>
+  
+  <div id="board">
+    <div class="column" data-status="todo">
+      <h2>To Do</h2>
+      <div class="task-list" id="todo"></div>
+    </div>
+    <div class="column" data-status="in-progress">
+      <h2>In Progress</h2>
+      <div class="task-list" id="in-progress"></div>
+    </div>
+    <div class="column" data-status="done">
+      <h2>Done</h2>
+      <div class="task-list" id="done"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
