@@ -1,5 +1,3 @@
-
-
 const STORAGE_KEY = "kanbanTasks";
 
 export const Storage = {
