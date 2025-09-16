@@ -6,7 +6,7 @@ let draggedId = null;
 export function initDragAndDrop(tasks) {
   document.addEventListener("dragstart", e => {
     if (e.target.classList.contains("task")) {
-      draggedId = e.target.dataset.id;
+      draggedId = e.target.dataset.id; // Store dragged task ID
       e.target.classList.add("dragging");
     }
   });
@@ -24,7 +24,7 @@ export function initDragAndDrop(tasks) {
       const newStatus = list.id;
       const task = tasks.find(t => t.id === draggedId);
       if (task) {
-        task.status = newStatus;
+        task.status = newStatus; // Update task status after drop
         Storage.save(tasks);
         renderTasks(tasks);
       }

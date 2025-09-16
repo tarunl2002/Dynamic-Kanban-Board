@@ -8,9 +8,9 @@ import { initDragAndDrop } from "./dragdrop.js";
 let tasks = Storage.load();
 
 function init() {
-  renderTasks(tasks);
-  initForm(tasks);
-  initDragAndDrop(tasks);
+  renderTasks(tasks);     //render tasks on page load
+  initForm(tasks);            //initialize form event listeners
+  initDragAndDrop(tasks);  //initialize drag and drop
 }
 
 init();
